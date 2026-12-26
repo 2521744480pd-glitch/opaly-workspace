@@ -1,0 +1,4 @@
+name,region,first_contact,last_contact,touch_count,replied,note
+Example Distributor LLC,NA,2026-12-20,2026-12-20,1,no,批发商
+Example Cabinet Factory,SEA,2026-12-21,2026-12-26,2,no,已发图册
+Example Replied Co,SEA,2026-12-21,2026-12-23,2,yes,已确认收到图册
